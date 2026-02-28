@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.swacidware.utils"},{"l":"com.swacidware.utils.api"}];updateSearchResults();

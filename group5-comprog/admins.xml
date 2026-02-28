@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<java version="22.0.1" class="java.beans.XMLDecoder">
+ <object class="com.project.data.Admins" id="Admins0">
+  <void property="admins">
+   <void method="put">
+    <string>15513658953166</string>
+    <object class="com.project.data.Admin">
+     <void property="id">
+      <string>7d4d0ad8-c285-4976-8303-cf9e845229ad</string>
+     </void>
+     <void property="password">
+      <string>jazz1234</string>
+     </void>
+     <void property="username">
+      <string>jazelle</string>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>184441797436800</string>
+    <object class="com.project.data.Admin">
+     <void property="id">
+      <string>b2901531-1836-4a26-be24-3a28562e206e</string>
+     </void>
+     <void property="password">
+      <string>jazz1234</string>
+     </void>
+     <void property="username">
+      <string>Jazelle</string>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>184631151567700</string>
+    <object class="com.project.data.Admin">
+     <void property="id">
+      <string>af9a6bbd-9580-400e-892d-3cb81c83161d</string>
+     </void>
+     <void property="password">
+      <string>pass1234</string>
+     </void>
+     <void property="username">
+      <string>Jazelle</string>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>215068137983000</string>
+    <object class="com.project.data.Admin">
+     <void property="id">
+      <string>f47ef735-fb48-4292-ad92-08fe7b2b4d91</string>
+     </void>
+     <void property="password">
+      <string>pass1234</string>
+     </void>
+     <void property="username">
+      <string>Admin1</string>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>218601509745100</string>
+    <object class="com.project.data.Admin">
+     <void property="id">
+      <string>533a13b5-94ab-4cd1-849e-825e89d68db0</string>
+     </void>
+     <void property="password">
+      <string>jazz1234</string>
+     </void>
+     <void property="username">
+      <string>jazz</string>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>220292664642100</string>
+    <object class="com.project.data.Admin">
+     <void property="id">
+      <string>36052c5a-986f-4622-a79f-6d937e353cf1</string>
+     </void>
+     <void property="password">
+      <string>sheann12</string>
+     </void>
+     <void property="username">
+      <string>she ann</string>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>221434531060000</string>
+    <object class="com.project.data.Admin">
+     <void property="id">
+      <string>32cee041-db56-470b-8d18-473790281c4a</string>
+     </void>
+     <void property="password">
+      <string>pass1234</string>
+     </void>
+     <void property="username">
+      <string>Mary</string>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>221524263827100</string>
+    <object class="com.project.data.Admin">
+     <void property="id">
+      <string>a978b16e-cdd2-447d-a36b-069438a0ee11</string>
+     </void>
+     <void property="password">
+      <string>asdfghjk</string>
+     </void>
+     <void property="username">
+      <string>mary</string>
+     </void>
+    </object>
+   </void>
+  </void>
+ </object>
+</java>

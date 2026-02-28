@@ -1,0 +1,122 @@
+@options
+@packages
+-classpath
+'/Users/fst.user/.m2/repository/org/apache/maven/plugins/maven-compiler-plugin/3.12.1/maven-compiler-plugin-3.12.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/shared/maven-shared-utils/3.4.2/maven-shared-utils-3.4.2.jar:/Users/fst.user/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/Users/fst.user/.m2/repository/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar:/Users/fst.user/.m2/repository/org/apache/maven/shared/maven-shared-incremental/1.1/maven-shared-incremental-1.1.jar:/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-component-annotations/1.5.5/plexus-component-annotations-1.5.5.jar:/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-java/1.2.0/plexus-java-1.2.0.jar:/Users/fst.user/.m2/repository/org/ow2/asm/asm/9.6/asm-9.6.jar:/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-compiler-api/2.14.2/plexus-compiler-api-2.14.2.jar:/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-compiler-manager/2.14.2/plexus-compiler-manager-2.14.2.jar:/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.jar:/Users/fst.user/.m2/repository/org/apache/maven/plugins/maven-javadoc-plugin/3.6.3/maven-javadoc-plugin-3.6.3.jar:/Users/fst.user/.m2/repository/javax/inject/javax.inject/1/javax.inject-1.jar:/Users/fst.user/.m2/repository/org/apache/maven/reporting/maven-reporting-api/3.1.1/maven-reporting-api-3.1.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/maven-archiver/3.6.1/maven-archiver-3.6.1.jar:/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-interpolation/1.26/plexus-interpolation-1.26.jar:/Users/fst.user/.m2/repository/org/apache/maven/shared/maven-invoker/3.2.0/maven-invoker-3.2.0.jar:/Users/fst.user/.m2/repository/org/apache/maven/shared/maven-common-artifact-filters/3.2.0/maven-common-artifact-filters-3.2.0.jar:/Users/fst.user/.m2/repository/org/apache/maven/maven-artifact/3.1.1/maven-artifact-3.1.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/maven-model/3.1.1/maven-model-3.1.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/maven-core/3.1.1/maven-core-3.1.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/maven-settings/3.1.1/maven-settings-3.1.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/maven-settings-builder/3.1.1/maven-settings-builder-3.1.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/maven-repository-metadata/3.1.1/maven-repository-metadata-3.1.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/maven-model-builder/3.1.1/maven-model-builder-3.1.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/maven-aether-provider/3.1.1/maven-aether-provider-3.1.1.jar:/Users/fst.user/.m2/repository/org/eclipse/aether/aether-spi/0.9.0.M2/aether-spi-0.9.0.M2.jar:/Users/fst.user/.m2/repository/org/eclipse/aether/aether-impl/0.9.0.M2/aether-impl-0.9.0.M2.jar:/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-classworlds/2.5.1/plexus-classworlds-2.5.1.jar:/Users/fst.user/.m2/repository/org/sonatype/plexus/plexus-sec-dispatcher/1.3/plexus-sec-dispatcher-1.3.jar:/Users/fst.user/.m2/repository/org/sonatype/plexus/plexus-cipher/1.4/plexus-cipher-1.4.jar:/Users/fst.user/.m2/repository/org/apache/maven/maven-plugin-api/3.1.1/maven-plugin-api-3.1.1.jar:/Users/fst.user/.m2/repository/org/eclipse/aether/aether-api/0.9.0.M2/aether-api-0.9.0.M2.jar:/Users/fst.user/.m2/repository/org/eclipse/aether/aether-util/0.9.0.M2/aether-util-0.9.0.M2.jar:/Users/fst.user/.m2/repository/org/eclipse/sisu/org.eclipse.sisu.plexus/0.0.0.M5/org.eclipse.sisu.plexus-0.0.0.M5.jar:/Users/fst.user/.m2/repository/javax/enterprise/cdi-api/1.0/cdi-api-1.0.jar:/Users/fst.user/.m2/repository/javax/annotation/jsr250-api/1.0/jsr250-api-1.0.jar:/Users/fst.user/.m2/repository/com/google/guava/guava/10.0.1/guava-10.0.1.jar:/Users/fst.user/.m2/repository/com/google/code/findbugs/jsr305/1.3.9/jsr305-1.3.9.jar:/Users/fst.user/.m2/repository/org/sonatype/sisu/sisu-guice/3.1.0/sisu-guice-3.1.0-no_aop.jar:/Users/fst.user/.m2/repository/aopalliance/aopalliance/1.0/aopalliance-1.0.jar:/Users/fst.user/.m2/repository/org/eclipse/sisu/org.eclipse.sisu.inject/0.0.0.M5/org.eclipse.sisu.inject-0.0.0.M5.jar:/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-sink-api/1.11.1/doxia-sink-api-1.11.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-logging-api/1.11.1/doxia-logging-api-1.11.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-site-renderer/1.11.1/doxia-site-renderer-1.11.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-core/1.11.1/doxia-core-1.11.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-decoration-model/1.11.1/doxia-decoration-model-1.11.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-skin-model/1.11.1/doxia-skin-model-1.11.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-module-xhtml/1.11.1/doxia-module-xhtml-1.11.1.jar:/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-module-xhtml5/1.11.1/doxia-module-xhtml5-1.11.1.jar:/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-i18n/1.0-beta-10/plexus-i18n-1.0-beta-10.jar:/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-container-default/1.0-alpha-30/plexus-container-default-1.0-alpha-30.jar:/Users/fst.user/.m2/repository/junit/junit/3.8.1/junit-3.8.1.jar:/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-velocity/1.2/plexus-velocity-1.2.jar:/Users/fst.user/.m2/repository/org/apache/velocity/velocity/1.7/velocity-1.7.jar:/Users/fst.user/.m2/repository/commons-lang/commons-lang/2.4/commons-lang-2.4.jar:/Users/fst.user/.m2/repository/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar:/Users/fst.user/.m2/repository/org/apache/maven/wagon/wagon-provider-api/2.4/wagon-provider-api-2.4.jar:/Users/fst.user/.m2/repository/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar:/Users/fst.user/.m2/repository/org/apache/commons/commons-text/1.11.0/commons-text-1.11.0.jar:/Users/fst.user/.m2/repository/org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14.jar:/Users/fst.user/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/fst.user/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/fst.user/.m2/repository/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.jar:/Users/fst.user/.m2/repository/com/thoughtworks/qdox/qdox/2.0.3/qdox-2.0.3.jar:/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-xml/3.0.0/plexus-xml-3.0.0.jar:/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-io/3.4.1/plexus-io-3.4.1.jar:/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-archiver/4.9.0/plexus-archiver-4.9.0.jar:/Users/fst.user/.m2/repository/org/apache/commons/commons-compress/1.24.0/commons-compress-1.24.0.jar:/Users/fst.user/.m2/repository/org/iq80/snappy/snappy/0.4/snappy-0.4.jar:/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-interactivity-api/1.1/plexus-interactivity-api-1.1.jar'
+-encoding
+'UTF-8'
+-protected
+-sourcepath
+'/Users/fst.user/tools/development/swacidware/swacidware/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2024. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'swacidware-util 1.0 API'
+-linkoffline
+'https://docs.oracle.com/en/java/javase/11/docs/api' '/Users/fst.user/tools/development/swacidware/swacidware/target/javadoc-bundle-options'
+-use
+-version
+-windowtitle
+'swacidware-util 1.0 API'
+com.swacidware.utils
+com.swacidware.utils.api
+/Users/fst.user/.m2/repository/org/apache/maven/plugins/maven-compiler-plugin/3.12.1/maven-compiler-plugin-3.12.1.jar = 1709464368038
+/Users/fst.user/.m2/repository/org/apache/maven/shared/maven-shared-utils/3.4.2/maven-shared-utils-3.4.2.jar = 1709464368562
+/Users/fst.user/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar = 1691421339510
+/Users/fst.user/.m2/repository/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar = 1691421339542
+/Users/fst.user/.m2/repository/org/apache/maven/shared/maven-shared-incremental/1.1/maven-shared-incremental-1.1.jar = 1662287695426
+/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-component-annotations/1.5.5/plexus-component-annotations-1.5.5.jar = 1662897612896
+/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-java/1.2.0/plexus-java-1.2.0.jar = 1709464368471
+/Users/fst.user/.m2/repository/org/ow2/asm/asm/9.6/asm-9.6.jar = 1709464368584
+/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-compiler-api/2.14.2/plexus-compiler-api-2.14.2.jar = 1709464371337
+/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-compiler-manager/2.14.2/plexus-compiler-manager-2.14.2.jar = 1709464368512
+/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.jar = 1709464371917
+/Users/fst.user/.m2/repository/org/apache/maven/plugins/maven-javadoc-plugin/3.6.3/maven-javadoc-plugin-3.6.3.jar = 1709960513575
+/Users/fst.user/.m2/repository/javax/inject/javax.inject/1/javax.inject-1.jar = 1662287651275
+/Users/fst.user/.m2/repository/org/apache/maven/reporting/maven-reporting-api/3.1.1/maven-reporting-api-3.1.1.jar = 1709960513380
+/Users/fst.user/.m2/repository/org/apache/maven/maven-archiver/3.6.1/maven-archiver-3.6.1.jar = 1709960513386
+/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-interpolation/1.26/plexus-interpolation-1.26.jar = 1691421339513
+/Users/fst.user/.m2/repository/org/apache/maven/shared/maven-invoker/3.2.0/maven-invoker-3.2.0.jar = 1709960513379
+/Users/fst.user/.m2/repository/org/apache/maven/shared/maven-common-artifact-filters/3.2.0/maven-common-artifact-filters-3.2.0.jar = 1709960513466
+/Users/fst.user/.m2/repository/org/apache/maven/maven-artifact/3.1.1/maven-artifact-3.1.1.jar = 1698252979864
+/Users/fst.user/.m2/repository/org/apache/maven/maven-model/3.1.1/maven-model-3.1.1.jar = 1698252979878
+/Users/fst.user/.m2/repository/org/apache/maven/maven-core/3.1.1/maven-core-3.1.1.jar = 1698252979918
+/Users/fst.user/.m2/repository/org/apache/maven/maven-settings/3.1.1/maven-settings-3.1.1.jar = 1709960513540
+/Users/fst.user/.m2/repository/org/apache/maven/maven-settings-builder/3.1.1/maven-settings-builder-3.1.1.jar = 1709960513512
+/Users/fst.user/.m2/repository/org/apache/maven/maven-repository-metadata/3.1.1/maven-repository-metadata-3.1.1.jar = 1709960513676
+/Users/fst.user/.m2/repository/org/apache/maven/maven-model-builder/3.1.1/maven-model-builder-3.1.1.jar = 1709960513646
+/Users/fst.user/.m2/repository/org/apache/maven/maven-aether-provider/3.1.1/maven-aether-provider-3.1.1.jar = 1709960513652
+/Users/fst.user/.m2/repository/org/eclipse/aether/aether-spi/0.9.0.M2/aether-spi-0.9.0.M2.jar = 1698252979644
+/Users/fst.user/.m2/repository/org/eclipse/aether/aether-impl/0.9.0.M2/aether-impl-0.9.0.M2.jar = 1698252979586
+/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-classworlds/2.5.1/plexus-classworlds-2.5.1.jar = 1709960513719
+/Users/fst.user/.m2/repository/org/sonatype/plexus/plexus-sec-dispatcher/1.3/plexus-sec-dispatcher-1.3.jar = 1662287651661
+/Users/fst.user/.m2/repository/org/sonatype/plexus/plexus-cipher/1.4/plexus-cipher-1.4.jar = 1662287651630
+/Users/fst.user/.m2/repository/org/apache/maven/maven-plugin-api/3.1.1/maven-plugin-api-3.1.1.jar = 1709960513744
+/Users/fst.user/.m2/repository/org/eclipse/aether/aether-api/0.9.0.M2/aether-api-0.9.0.M2.jar = 1698252979655
+/Users/fst.user/.m2/repository/org/eclipse/aether/aether-util/0.9.0.M2/aether-util-0.9.0.M2.jar = 1662287763579
+/Users/fst.user/.m2/repository/org/eclipse/sisu/org.eclipse.sisu.plexus/0.0.0.M5/org.eclipse.sisu.plexus-0.0.0.M5.jar = 1709960513747
+/Users/fst.user/.m2/repository/javax/enterprise/cdi-api/1.0/cdi-api-1.0.jar = 1662287650911
+/Users/fst.user/.m2/repository/javax/annotation/jsr250-api/1.0/jsr250-api-1.0.jar = 1662287650972
+/Users/fst.user/.m2/repository/com/google/guava/guava/10.0.1/guava-10.0.1.jar = 1698252979209
+/Users/fst.user/.m2/repository/com/google/code/findbugs/jsr305/1.3.9/jsr305-1.3.9.jar = 1667887947871
+/Users/fst.user/.m2/repository/org/sonatype/sisu/sisu-guice/3.1.0/sisu-guice-3.1.0-no_aop.jar = 1698252979156
+/Users/fst.user/.m2/repository/aopalliance/aopalliance/1.0/aopalliance-1.0.jar = 1662287651286
+/Users/fst.user/.m2/repository/org/eclipse/sisu/org.eclipse.sisu.inject/0.0.0.M5/org.eclipse.sisu.inject-0.0.0.M5.jar = 1709960513869
+/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-sink-api/1.11.1/doxia-sink-api-1.11.1.jar = 1709960514186
+/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-logging-api/1.11.1/doxia-logging-api-1.11.1.jar = 1709960514044
+/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-site-renderer/1.11.1/doxia-site-renderer-1.11.1.jar = 1709960513893
+/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-core/1.11.1/doxia-core-1.11.1.jar = 1709960514279
+/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-decoration-model/1.11.1/doxia-decoration-model-1.11.1.jar = 1709960514133
+/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-skin-model/1.11.1/doxia-skin-model-1.11.1.jar = 1709960514132
+/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-module-xhtml/1.11.1/doxia-module-xhtml-1.11.1.jar = 1709960514145
+/Users/fst.user/.m2/repository/org/apache/maven/doxia/doxia-module-xhtml5/1.11.1/doxia-module-xhtml5-1.11.1.jar = 1709960514187
+/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-i18n/1.0-beta-10/plexus-i18n-1.0-beta-10.jar = 1662287763978
+/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-container-default/1.0-alpha-30/plexus-container-default-1.0-alpha-30.jar = 1662287768638
+/Users/fst.user/.m2/repository/junit/junit/3.8.1/junit-3.8.1.jar = 1662287699336
+/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-velocity/1.2/plexus-velocity-1.2.jar = 1662287768819
+/Users/fst.user/.m2/repository/org/apache/velocity/velocity/1.7/velocity-1.7.jar = 1662287768999
+/Users/fst.user/.m2/repository/commons-lang/commons-lang/2.4/commons-lang-2.4.jar = 1662287769040
+/Users/fst.user/.m2/repository/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar = 1709960514597
+/Users/fst.user/.m2/repository/org/apache/maven/wagon/wagon-provider-api/2.4/wagon-provider-api-2.4.jar = 1709960514433
+/Users/fst.user/.m2/repository/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar = 1709960514620
+/Users/fst.user/.m2/repository/org/apache/commons/commons-text/1.11.0/commons-text-1.11.0.jar = 1709960514493
+/Users/fst.user/.m2/repository/org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14.jar = 1709960514701
+/Users/fst.user/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar = 1667885239059
+/Users/fst.user/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar = 1662287652835
+/Users/fst.user/.m2/repository/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.jar = 1709960514666
+/Users/fst.user/.m2/repository/com/thoughtworks/qdox/qdox/2.0.3/qdox-2.0.3.jar = 1697991304719
+/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-xml/3.0.0/plexus-xml-3.0.0.jar = 1709960514691
+/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-io/3.4.1/plexus-io-3.4.1.jar = 1698252437650
+/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-archiver/4.9.0/plexus-archiver-4.9.0.jar = 1709960514790
+/Users/fst.user/.m2/repository/org/apache/commons/commons-compress/1.24.0/commons-compress-1.24.0.jar = 1709960514922
+/Users/fst.user/.m2/repository/org/iq80/snappy/snappy/0.4/snappy-0.4.jar = 1662287652313
+/Users/fst.user/.m2/repository/org/codehaus/plexus/plexus-interactivity-api/1.1/plexus-interactivity-api-1.1.jar = 1709960514806
+/Users/fst.user/tools/development/swacidware/swacidware/src/main/java = 1709464754316
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/constant-values.html = 1709980115668
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/tag-search-index.js = 1709980115687
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/overview-tree.html = 1709980115680
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/module-search-index.js = 1709980115686
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/index.html = 1709980115681
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/package-search-index.js = 1709980115686
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/jquery-ui.overrides.css = 1709980115702
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/serialized-form.html = 1709980115672
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/index-all.html = 1709980115692
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/allpackages-index.html = 1709980115686
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/member-search-index.js = 1709980115687
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/copy.svg = 1709980115699
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/script.js = 1709980115698
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/stylesheet.css = 1709980115698
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/search-page.js = 1709980115700
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/overview-summary.html = 1709980115693
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/help-doc.html = 1709980115697
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/element-list = 1709980115648
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/search.html = 1709980115693
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/allclasses-index.html = 1709980115685
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/type-search-index.js = 1709980115687
+/Users/fst.user/tools/development/swacidware/swacidware/target/apidocs/search.js = 1709980115700

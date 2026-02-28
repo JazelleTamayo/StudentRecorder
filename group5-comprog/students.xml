@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<java version="22.0.1" class="java.beans.XMLDecoder">
+ <object class="com.project.data.Students" id="Students0">
+  <void property="students">
+   <void method="put">
+    <string>9449733045833</string>
+    <object class="com.project.data.Student">
+     <void property="age">
+      <int>19</int>
+     </void>
+     <void property="email">
+      <string>joemarietibur@gmail.com</string>
+     </void>
+     <void property="id">
+      <string>12345678</string>
+     </void>
+     <void property="name">
+      <string>Joemarie Jean Tibur</string>
+     </void>
+     <void property="yearLevel">
+      <int>2</int>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>10047363816916</string>
+    <object class="com.project.data.Student">
+     <void property="age">
+      <int>20</int>
+     </void>
+     <void property="email">
+      <string>ejhie@gmail.com</string>
+     </void>
+     <void property="id">
+      <string>21418470</string>
+     </void>
+     <void property="name">
+      <string>Ejhie Pacquiao</string>
+     </void>
+     <void property="yearLevel">
+      <int>1</int>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>16791912141916</string>
+    <object class="com.project.data.Student">
+     <void property="age">
+      <int>19</int>
+     </void>
+     <void property="email">
+      <string>Pancho@gmail.com</string>
+     </void>
+     <void property="id">
+      <string>21454640</string>
+     </void>
+     <void property="name">
+      <string>Mary Jasmin Pancho</string>
+     </void>
+     <void property="yearLevel">
+      <int>1</int>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>183407396441300</string>
+    <object class="com.project.data.Student">
+     <void property="age">
+      <int>18</int>
+     </void>
+     <void property="email">
+      <string>jazellet5@gmail.com</string>
+     </void>
+     <void property="id">
+      <string>23756257</string>
+     </void>
+     <void property="name">
+      <string>Jazelle Tamayo</string>
+     </void>
+     <void property="yearLevel">
+      <int>1</int>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>184850077330600</string>
+    <object class="com.project.data.Student">
+     <void property="age">
+      <int>19</int>
+     </void>
+     <void property="email">
+      <string>althea@gmail.com</string>
+     </void>
+     <void property="id">
+      <string>13456789</string>
+     </void>
+     <void property="name">
+      <string>Althea Kathleen Carpentero</string>
+     </void>
+     <void property="yearLevel">
+      <int>1</int>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>220408303181400</string>
+    <object class="com.project.data.Student">
+     <void property="age">
+      <int>19</int>
+     </void>
+     <void property="email">
+      <string>sheann@gmail.com</string>
+     </void>
+     <void property="id">
+      <string>21420450</string>
+     </void>
+     <void property="name">
+      <string>she ann</string>
+     </void>
+     <void property="yearLevel">
+      <int>1</int>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>221719348668000</string>
+    <object class="com.project.data.Student">
+     <void property="age">
+      <int>21</int>
+     </void>
+     <void property="email">
+      <string>dame@gmail.com</string>
+     </void>
+     <void property="id">
+      <string>21418470</string>
+     </void>
+     <void property="name">
+      <string>Dame Quinn</string>
+     </void>
+     <void property="yearLevel">
+      <int>4</int>
+     </void>
+    </object>
+   </void>
+   <void method="put">
+    <string>222603067538100</string>
+    <object class="com.project.data.Student">
+     <void property="age">
+      <int>858</int>
+     </void>
+     <void property="email">
+      <string>joe@gmail.com</string>
+     </void>
+     <void property="id">
+      <string>5tgh6y</string>
+     </void>
+     <void property="name">
+      <string>f3rfr</string>
+     </void>
+     <void property="yearLevel">
+      <int>1</int>
+     </void>
+    </object>
+   </void>
+  </void>
+ </object>
+</java>
